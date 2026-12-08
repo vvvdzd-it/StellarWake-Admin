@@ -1,0 +1,15 @@
+name = "stellar-wake-api"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stellar-wake"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "stellar-wake-assets"
+
+[vars]
+ALLOWED_ORIGIN = "https://stellarwake.ru"
